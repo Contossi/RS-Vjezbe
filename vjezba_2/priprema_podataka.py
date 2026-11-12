@@ -1,4 +1,4 @@
-import asyncio, random, time
+import asyncio, random, time, json
 
 
 async def proizvodi():
@@ -7,7 +7,11 @@ async def proizvodi():
     print("Zavrsetak dohvacanja proizvoda")
     return [
         {"id": 1, "name": "Bežični miš", "price": 24.9, "category": "Periferija"},
-        {"id": 2, "name": "USB-C hub", "price": 34.5, "category": "Dodaci"},
+        {"id": 2, "name": "Mehanička tipkovnica", "price": 79.0, "category": "Periferija"},
+        {"id": 3, "name": "USB-C hub", "price": 34.5, "category": "Dodaci"},
+        {"id": 4, "name": "Stalak za laptop", "price": 29.99, "category": "Dodaci"},
+        {"id": 5, "name": "Slušalice s mikrofonom", "price": 59.0, "category": "Zvuk"},
+        {"id": 6, "name": "Web kamera 1080p", "price": 44.0, "category": "Video"},
     ]
 
 async def dostava():
@@ -47,5 +51,14 @@ async def main():
     kraj = time.perf_counter()
 
     print(f"Ukupno vrijeme izvođenja: {kraj - pocetak:.2f} s")
+    
+    objedinjeno = {
+        "proizvodi": podaci_proizvodi,
+        "dostava": podaci_dostava,
+        "recenzije": podaci_recenzije,
+    }
+
+    with open("podaci.json", "w", encoding="utf-8") as f:
+        json.dump(objedinjeno, f, ensure_ascii=False, indent=2)
 
 asyncio.run(main())
