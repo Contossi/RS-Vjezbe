@@ -1,0 +1,32 @@
+[
+  {
+    "kamera_id": "PU-01",
+    "grad": "Pula",
+    "ulaz": "sjever"
+  },
+  {
+    "kamera_id": "PU-02",
+    "grad": "Pula",
+    "ulaz": "jug"
+  },
+  {
+    "kamera_id": "RO-01",
+    "grad": "Rovinj",
+    "ulaz": "sjever"
+  },
+  {
+    "kamera_id": "RO-02",
+    "grad": "Rovinj",
+    "ulaz": "jug"
+  },
+  {
+    "kamera_id": "PO-01",
+    "grad": "Poreč",
+    "ulaz": "sjever"
+  },
+  {
+    "kamera_id": "PO-02",
+    "grad": "Poreč",
+    "ulaz": "jug"
+  }
+]
